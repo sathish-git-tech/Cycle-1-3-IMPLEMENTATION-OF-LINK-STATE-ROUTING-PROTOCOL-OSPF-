@@ -1,5 +1,7 @@
 # Cycle-1-3-IMPLEMENTATION-OF-LINK-STATE-ROUTING-PROTOCOL-OSPF-
 # 🧪 IMPLEMENTATION OF LINK STATE ROUTING PROTOCOL (OSPF)
+# NAME:SATHISH S
+# REG NO:212223063006
 
 ## 🎯 AIM
 To connect computers in multiple networks using Open Shortest Path First (OSPF) Routing Protocol and to verify the connectivity between computers.
@@ -38,7 +40,7 @@ To connect computers in multiple networks using Open Shortest Path First (OSPF) 
 *(Insert diagram or screenshot from Packet Tracer)*
 
 ---
-<img width="919" height="378" alt="image" src="https://github.com/user-attachments/assets/ca993ef1-ac39-413a-a79b-bd26f9cc0615" />
+<img width="955" height="1018" alt="image" src="https://github.com/user-attachments/assets/d2333822-1f27-4be2-98ef-80f037bdce26" />
 
 
 ## 🧭 PROCEDURE
@@ -110,7 +112,9 @@ Router1# show ip route
 ```
 ## 📤 OUTPUT
 ---
-<img width="841" height="1013" alt="image" src="https://github.com/user-attachments/assets/54e37780-24ab-404b-bcdf-566a194afcb9" />
+<img width="952" height="1012" alt="image" src="https://github.com/user-attachments/assets/30d5babc-9966-4141-a313-d7d80577976a" />
+<img width="950" height="1013" alt="image" src="https://github.com/user-attachments/assets/e467bb5a-9015-4c4e-b222-d88504e93a28" />
+
 
 
 
